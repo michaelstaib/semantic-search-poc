@@ -1,0 +1,9 @@
+{
+  "name": "remote-api",
+  "transports": {
+    "http": {
+      "clientName": "fusion",
+      "url": "https://api.github.com/graphql"
+    }
+  }
+}
